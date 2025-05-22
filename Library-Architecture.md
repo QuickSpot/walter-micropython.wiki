@@ -39,4 +39,5 @@ The library's structure is geared towards separation of concerns, using mixins f
 
 Mixins are separate modules that provide functionality to the modem, by "mixing" them in the modem on initialisation. 
 
->It is important that are independent of one another, this means that they do not import from or rely on other mixins.
+> [!NOTE]
+> It is important that are independent of one another, this means that they do not import from or rely on other mixins.
